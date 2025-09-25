@@ -1,0 +1,14 @@
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\bin\Debug\net9.0\ProjectTwo.exe
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\bin\Debug\net9.0\ProjectTwo.deps.json
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\bin\Debug\net9.0\ProjectTwo.runtimeconfig.json
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\bin\Debug\net9.0\ProjectTwo.dll
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\bin\Debug\net9.0\ProjectTwo.pdb
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.GeneratedMSBuildEditorConfig.editorconfig
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.AssemblyInfoInputs.cache
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.AssemblyInfo.cs
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.csproj.CoreCompileInputs.cache
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.dll
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\refint\ProjectTwo.dll
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.pdb
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ProjectTwo.genruntimeconfig.cache
+H:\Users\Bolaji\Documents\C# Aptech Projects\ProjectTwo\ProjectTwo\obj\Debug\net9.0\ref\ProjectTwo.dll
